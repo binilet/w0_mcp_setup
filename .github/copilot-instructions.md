@@ -16,6 +16,10 @@ Produce correct, readable solutions
 - write modular code
 - make sure to comment every part of the code
 
+## On Setup
+- use `pip` for Python dependencies
+- use `npm` for JavaScript dependencies
+
 ## On Debugging
 - Mention root cause
 - Fix the issue
